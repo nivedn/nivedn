@@ -8,7 +8,7 @@ ML compilers and GPU inference performance: MLIR, Triton, CUDA, vLLM. I build sy
 
 | Project | What it is | Stack | Result |
 |---|---|---|---|
-| [**ForgeML**](https://github.com/nivedn/ForgeML) | A small neural-network compiler on MLIR: PyTorch/ONNX import, a custom `forge` dialect, fusion, tiling, memory planning, vectorization, CPU JIT. Around it: a simulated NPU with INT8, a paged KV-cache simulator, Triton GPU kernels, and a vLLM plugin. [Demo video](https://github.com/nivedn/ForgeML/blob/main/docs/demo/forgeml-demo.mp4), [case study](https://github.com/nivedn/ForgeML/blob/main/docs/case-study.html) | C++17, MLIR/LLVM, Python, Triton, CUDA, vLLM | Checked against PyTorch on a 192-run harness, CI on every push. CPU code is 3 to 25% of PyTorch's speed; the vLLM op matches stock output and is not faster (both written up) |
+| [**ForgeML**](https://github.com/nivedn/ForgeML) | A small neural-network compiler on MLIR: PyTorch/ONNX import, a custom `forge` dialect, fusion, tiling, memory planning, vectorization, CPU JIT. Around it: a simulated NPU with INT8, a paged KV-cache simulator, Triton GPU kernels, and a vLLM plugin. [Demo video](https://github.com/nivedn/ForgeML/blob/main/docs/demo/forgeml-demo.mp4) | C++17, MLIR/LLVM, Python, Triton, CUDA, vLLM | Checked against PyTorch on a 192-run harness, CI on every push. CPU code is 3 to 25% of PyTorch's speed; the vLLM op matches stock output and is not faster (both written up) |
 | [**LLM Inference Performance Lab**](https://github.com/nivedn/llm-inference-performance) | A benchmarking and serving lab for how far LLM inference on a GPU can be pushed under latency, throughput and memory constraints | Python | Early stage: benchmark infrastructure (phase 0) |
 
 ## Measured Results
